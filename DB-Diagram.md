@@ -1,1 +1,1 @@
-![DB](https://github.com/CPqD/aries-flutter-sdk/blob/main/images/db.png)
+![DB](https://github.com/CPqD/aries-flutter-sdk/blob/main/docs/images/db.png)
