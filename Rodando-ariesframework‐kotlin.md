@@ -4,13 +4,13 @@
 2. Versões do java compatíveis: 11 e 17 (preferencialmente 17)
 3. Alterar a versão do gradle em `gradle-wrapper.properties`
 
-```json
+```
 distributionUrl=https\://services.gradle.org/distributions/gradle-8.10.2-bin.zip
 ```
 
 4. em build.grade (Modulo: ariesframework) mudar as linhas abaixo
 
-```json
+```
 ext["githubUsername"] = "seu usuario"
 ext["githubToken"] = "seu token"
 ```
@@ -25,12 +25,12 @@ ext["githubToken"] = "seu token"
     
 6. Em app > kotlin + java > org.hyperledger.ariesproject > WalletApp.kt, mudar a invitation url para a do cpqd
 
-```json
+```
 val invitationUrl = "https://blockchain.cpqd.com.br/cpqdid/agent-mediator-endpoint-com?c_i=eyJAdHlwZSI6ICJkaWQ6c292OkJ6Q2JzTlloTXJqSGlxWkRUVUFTSGc7c3BlYy9jb25uZWN0aW9ucy8xLjAvaW52aXRhdGlvbiIsICJAaWQiOiAiMGEyYzc4MTYtMGYxZC00OTc3LTg5YzAtMGE0NmNhNTg4Nzk0IiwgInJlY2lwaWVudEtleXMiOiBbIjRFVFhHZGM3UjJzYVBzZktZR1g1dU15dDNFWU5aQVdyejJpN3VXbnN0eGJkIl0sICJsYWJlbCI6ICJNZWRpYWRvciBTT1UgaUQiLCAic2VydmljZUVuZHBvaW50IjogImh0dHBzOi8vYmxvY2tjaGFpbi5jcHFkLmNvbS5ici9jcHFkaWQvYWdlbnQtbWVkaWF0b3ItZW5kcG9pbnQtY29tIn0="
 ```
 
 7. Adicionar o caminho para o arquivo genesis em WalletApp.kt
 
-```json
+```
 const val genesisPath = "genesiscpqd.txn"
 ```
