@@ -8,7 +8,14 @@
 distributionUrl=https\://services.gradle.org/distributions/gradle-8.10.2-bin.zip
 ```
 
-4. em build.grade (Modulo: ariesframework) mudar as linhas abaixo
+4. em build.gradle (Modulo: ariesframework) mudar as linhas abaixo
+
+```
+ext["githubUsername"] = "seu usuario"
+ext["githubToken"] = "seu token"
+```
+
+4.1. em settings.gradle mudar as linhas abaixo
 
 ```
 ext["githubUsername"] = "seu usuario"
