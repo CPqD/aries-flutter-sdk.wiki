@@ -1,5 +1,5 @@
 # 🟢 Versão 4 - mais atualizada
-[SGD Serpro CPQD - versão .postman_collection.json](https://github.com/CPqD/aries-flutter-sdk/blob/main/docs/utils/SGD%20Serpro%20CPQD%20-%20vers%C3%A3o%204.postman_collection.json)<br>
+[SGD Serpro CPQD - versão 4.postman_collection.json](https://github.com/CPqD/aries-flutter-sdk/blob/main/docs/utils/SGD%20Serpro%20CPQD%20-%20vers%C3%A3o%204.postman_collection.json)<br>
 
 # 🟠 Versão 3
 [SGD Serpro CPQD - versão 3.postman_collection.json](https://github.com/CPqD/aries-flutter-sdk/blob/main/docs/utils/SGD%20Serpro%20CPQD%20-%20vers%C3%A3o%203.postman_collection.json)<br>
